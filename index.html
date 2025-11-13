@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amaringi Order Form</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="form-container">
+    <h2>Order Imbada</h2>
+    <form id="orderForm" action="https://formspree.io/f/mayvlajq" method="POST">
+        <label for="name">Full Name:</label>
+        <input type="text" name="name" id="name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email" required>
+
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="Male" id="male" required>
+        <label for="male">Male</label>
+        <input type="radio" name="gender" value="Female" id="female" required>
+        <label for="female">Female</label>
+
+        <label for="order_date">Date of Ordering:</label>
+        <input type="date" name="order_date" id="order_date" required>
+
+        <label for="quantity">Number of Products:</label>
+        <input type="number" name="quantity" id="quantity" min="1" required>
+
+        <label for="comments">Comments about the Service:</label>
+        <textarea name="comments" id="comments" rows="4"></textarea>
+
+        <button type="submit">Submit Order</button>
+    </form>
+
+    <div id="thankYouMessage" style="display:none;">
+        <h3>Thank you! Your order has been sent.</h3>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
